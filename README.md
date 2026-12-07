@@ -1,0 +1,1 @@
+AMP Phase 3 v3.0 — Weeks 9–12. Export JSON backup first; upload all seven files to existing repository. Same ampState key. Earlier phase records without phase metadata export as unknown earlier phase. Background iOS audio remains subject to suspension. Optional extra sets not automatically added. Phase 4 recovery block is not included.
